@@ -48,13 +48,13 @@ Native modules are bundled using `prebuildify`, so installation should be as sim
 With `npm`:
 
 ```bash
-npm install usb
+npm install usb@libusb
 ```
 
 With `yarn`:
 
 ```bash
-yarn add usb
+yarn add usb@libusb
 ```
 
 __Note:__ the library is now written in `TypeScript`, so a separate types file is not longer required to be installed (e.g. don't install `@types/usb`).
