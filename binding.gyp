@@ -42,7 +42,7 @@
       ],
       'include_dirs+': [
         'src/',
-        "<!@(node -p \"require('node-addon-api').include\")"
+        "<!(node -p \"require('node-addon-api').include_dir\")"
       ],
       'conditions' : [
           ['use_system_libusb=="false" and OS!="freebsd"', {
